@@ -1,0 +1,7 @@
+import joblib
+
+model = joblib.load("customers.pkl")
+
+prediction = model.predict([[90, 80]])
+
+print("Customer Cluster:", prediction)
