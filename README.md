@@ -81,7 +81,7 @@ streamlit run app.py
 
 Deployment
 
-Deployed application: [Add your Streamlit deployment URL here]
+Deployed application: [https://customers-segmentation-project.streamlit.app/]
 
 Author
 
